@@ -16,3 +16,13 @@ class Livre extends media {
     print("Ceci est un livre : $titre par $auteur");
   }
 }
+
+class Film extends media {
+  final int dureeMinutes;
+
+  Film(super.titre, this.dureeMinutes);
+  @override
+  void afficherType() {
+    print("Ceci est un film : $titre (${dureeMinutes})");
+  }
+}
