@@ -26,3 +26,14 @@ class Rectangle extends Forme {
     return longueur * largeur;
   }
 }
+
+void main() {
+  var cercle = Cercle(6.0);
+  var rectangle = Rectangle(5.0, 2.0);
+
+  cercle.afficherMessage();
+  print("Aire du cercle: ${cercle.calcularAire()}");
+
+  rectangle.afficherMessage();
+  print("Aire du rectangle : ${rectangle.calcularAire()}");
+}
