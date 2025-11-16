@@ -26,3 +26,13 @@ class BaseDeDonnees implements Connectable {
     print("BaseDeDonnees: Deconnexion reussie");
   }
 }
+
+void main() {
+  var serveur = ServeurAPI();
+  var BdD = BaseDeDonnees();
+  List<Connectable> services = [serveur, BdD];
+  for (var service in services) {
+    service.Connecter("Administrator");
+    service.Deconnecter();
+  }
+}
