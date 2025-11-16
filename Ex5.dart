@@ -5,3 +5,13 @@ abstract class Forme {
     print("Calcul de l'aire: ");
   }
 }
+
+class Cercle extends Forme {
+  final double rayon;
+  Cercle(this.rayon);
+
+  @override
+  double calcularAire() {
+    return 3.14 * rayon * rayon;
+  }
+}
