@@ -1,28 +1,28 @@
-class Connectable {
-  void Connecter(String utilisateur);
-  void Deconnecter();
+abstract class Connectable {
+  void connecter(String utilisateur);
+  void deconnecter();
 }
 
 class ServeurAPI implements Connectable {
   @override
-  void Connecter(String utilisateur) {
+  void connecter(String utilisateur) {
     print("ServeurAPI : connexion etablie $utilisateur");
   }
 
   @override
-  void Deconnecter() {
+  void deconnecter() {
     print("ServeurAPI: Deconnexion");
   }
 }
 
 class BaseDeDonnees implements Connectable {
   @override
-  void Connecter(String utilisateur) {
+  void connecter(String utilisateur) {
     print("BaseDeDonnees: Connexion etablie pour $utilisateur");
   }
 
   @override
-  void Deconnecter() {
+  void deconnecter() {
     print("BaseDeDonnees: Deconnexion reussie");
   }
 }
@@ -32,7 +32,7 @@ void main() {
   var BdD = BaseDeDonnees();
   List<Connectable> services = [serveur, BdD];
   for (var service in services) {
-    service.Connecter("Administrator");
-    service.Deconnecter();
+    service.connecter("Administrator");
+    service.deconnecter();
   }
 }
