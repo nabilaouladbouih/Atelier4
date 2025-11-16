@@ -15,3 +15,14 @@ class Cercle extends Forme {
     return 3.14 * rayon * rayon;
   }
 }
+
+class Rectangle extends Forme {
+  final double longueur;
+  final double largeur;
+
+  Rectangle(this.longueur, this.largeur);
+  @override
+  double calcularAire() {
+    return longueur * largeur;
+  }
+}
