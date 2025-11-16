@@ -15,3 +15,14 @@ class Compte {
     }
   }
 }
+
+void main() {
+  var monCompte = Compte("NAB001");
+
+  print("Solde initial : ${monCompte}");
+
+  monCompte.depot(150.75);
+  print("Mon solde apres depot : ${monCompte}");
+
+  monCompte.depot(-50.0);
+}
