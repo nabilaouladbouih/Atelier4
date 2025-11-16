@@ -14,3 +14,15 @@ class ServeurAPI implements Connectable {
     print("ServeurAPI: Deconnexion");
   }
 }
+
+class BaseDeDonnees implements Connectable {
+  @override
+  void Connecter(String utilisateur) {
+    print("BaseDeDonnees: Connexion etablie pour $utilisateur");
+  }
+
+  @override
+  void Deconnecter() {
+    print("BaseDeDonnees: Deconnexion reussie");
+  }
+}
